@@ -2,33 +2,41 @@
 
 ## 📌 About the Project
 
-This project is a personal portfolio website built as the final capstone project of the Discovery Web Piscine.
+A personal portfolio website developed as the final capstone project of the Discovery Web Piscine.
 
-The website introduces me, showcases my skills and projects, and provides a way to contact me. It was built from scratch using HTML5, CSS3, and JavaScript without using any frameworks or templates.
+The website introduces me as a Computer Engineer and Junior QA Engineer, showcases my educational background, technical skills, and software testing projects, and provides contact information.
+
+Built from scratch using HTML5, CSS3, and JavaScript without using frameworks or templates.
 
 ## ✨ Features
 
-- **Header & Navigation:** Navigate between the different sections of the website.
-- **About Me:** A short introduction with a personal photo.
-- **Skills:** A grid displaying my technical skills.
-- **Projects:** A showcase of my work from Projects 00, 01, 02, and 03.
-- **Hobbies:** A section about my personal interests.
-- **Contact Form:** A form for composing a message.
-- **Theme Switcher:** Switch between light and dark themes.
-- **Responsive Design:** A layout that adapts to different screen sizes.
-- **Mobile Navigation:** A responsive navigation menu for smaller screens.
+- **Home:** Personal introduction and welcome section.
+- **About Me:** Background and professional interests.
+- **Education & Training:** Academic background, training programs, and self-learning experience.
+- **Skills:** Technical skills in manual testing, automation testing, API testing, database testing, mobile testing, and cybersecurity fundamentals.
+- **Projects:** Showcase of six software testing projects with links to their GitHub repositories.
+- **Hobbies & Interests:** Personal and professional interests.
+- **Contact:** Contact form that prepares an email message.
+- **Theme Switcher:** Toggle between light and dark themes.
+- **Responsive Design:** Adapts to different screen sizes.
+- **Mobile Navigation:** Responsive navigation menu for mobile devices.
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript (ES6+)
-- Git & GitHub
+- Git
+- GitHub
+
+## 🌐 Live Demo
+
+[Visit My Portfolio](https://tasneemtanashat.github.io/eng.tasneemtanashat-portfolio/)
 
 ## 📂 Project Structure
 
 ```text
-ex00/
+eng.tasneemtanashat-portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -37,15 +45,25 @@ ex00/
 └── README.md
 ```
 
-## 🚀 How to Run
+## 🚀 How to Run Locally
 
-1. Clone or download this repository.
-2. Open the `ex00` folder.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/TasneemTanashat/eng.tasneemtanashat-portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd eng.tasneemtanashat-portfolio
+   ```
+
 3. Open `index.html` in your web browser.
-4. Explore the different sections and try the theme switcher and navigation menu.
 
 ## 👩‍💻 Author
 
-**Tasneem Tanashat**
+**Eng. Tasneem Tanashat**
 
 - GitHub: [TasneemTanashat](https://github.com/TasneemTanashat)
+- LinkedIn: [Tasneem Tanashat](https://www.linkedin.com/in/tasneem-tanashat/)
