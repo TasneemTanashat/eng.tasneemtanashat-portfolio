@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eng Tasneem Tanashat</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Tasneem<span>.</span></a>
+
+            <button id="menu-button" class="menu-button"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+		<a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#hobbies">Hobbies</a>
+                <a href="#contact">Contact</a>
+
+                <button id="theme-button" class="theme-button"
+                    aria-pressed="false">
+                    ☾ Change Theme
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home -->
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <p class="small-title">HELLO, WELCOME TO MY WORLD</p>
+
+                <h1>I'm <span>Eng. Tasneem Tanashat</span></h1>
+
+                <h2>Computer Engineer & Junior QA Engineer</h2>
+
+                <p>
+                 I enjoy finding bugs and improving software quality. I am passionate about manual testing and automation, and eager to learn and contribute to a team.
+                </p>
+
+                <a href="#projects" class="button">Explore My Work</a>
+            </div>
+
+            <div class="profile">
+                <img
+                    src="assets/profile.jpg"
+                    alt="Tasneem Tanashat"
+                    onerror="this.style.display='none';
+                    document.getElementById('photo-placeholder').style.display='flex';">
+
+                <div id="photo-placeholder" class="photo-placeholder">
+                    My Photo ♡
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me -->
+        <section class="section about" id="about">
+            <p class="small-title">GET TO KNOW ME</p>
+            <h2 class="section-title">About Me</h2>
+
+	<p class="description">
+                I am a Computer Engineering graduate from Jordan University
+                of Science and Technology. I am interested in Software
+                Quality Assurance, especially manual testing and test
+                automation. I enjoy finding problems, paying attention
+                to details, and helping create a better user experience.
+            </p>
+
+
+        </section>
+
+	<!-- Education & Training -->
+	<section class="section education" id="education">
+    	<p class="small-title">MY ACADEMIC BACKGROUND</p>
+    	<h2 class="section-title">Education & Training</h2>
+
+    	<div class="education-list">
+
+        <article class="education-item">
+            <div class="education-content">
+                <span class="education-date">Sep 2026 – Nov 2026</span>
+                <h3>42 Advanced Digital Skills Program</h3>
+                <h4>42 Amman – Cybersecurity Track</h4>
+                <p>
+                    Focused on web technologies, cybersecurity
+                    fundamentals, web vulnerability identification,
+                    and basic Python scripting for testing.
+                </p>
+            </div>
+        </article>
+
+        <article class="education-item">
+            <div class="education-content">
+                <span class="education-date">Apr 2026 – Sep 2026</span>
+                <h3>Software Quality Assurance Engineering</h3>
+                <h4>Princess Sumaya University for Technology (PSUT)</h4>
+                <p>
+                    Professional training in software testing
+                    methodologies, manual testing, automation,
+                    API testing, and quality assurance practices.
+                </p>
+            </div>
+        </article>
+
+        <article class="education-item">
+            <div class="education-content">
+                <span class="education-date">Mar 2026 – Apr 2026</span>
+                <h3>Software Quality Assurance – Self-Study</h3>
+                <h4>Independent Learning</h4>
+                <p>
+                    Explored QA fundamentals, testing methodologies,
+                    test case design, test execution, and bug reporting.
+                </p>
+            </div>
+        </article>
+
+        <article class="education-item">
+            <div class="education-content">
+                <span class="education-date">Oct 2025 – Mar 2026</span>
+                <h3>UI/UX Design – Self-Study</h3>
+                <h4>Independent Learning</h4>
+                <p>
+                    Learned UI/UX principles, wireframing, and
+                    interactive prototyping using Figma.
+                    Designed 3 projects: 2 mobile apps and 1 website.
+                </p>
+            </div>
+        </article>
+
+        <article class="education-item">
+            <div class="education-content">
+                <span class="education-date">2020 – 2025</span>
+                <h3>Bachelor's Degree in Computer Engineering</h3>
+                <h4>Jordan University of Science and Technology (JUST)</h4>
+                <p>
+                    GPA: 3.0/4.0 – Very Good
+                    <br>
+                    Dean's List (2021–2022)
+                </p>
+            </div>
+        </article>
+
+    	</div>
+	</section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <p class="small-title">WHAT I HAVE LEARNED</p>
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-grid">
+                <article class="card">
+                    <span class="card-icon">♡</span>
+                    <h3>Manual Testing</h3>
+                    <p>Test cases, bug reports, regression and exploratory testing.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-icon">✿</span>
+                    <h3>Automation Testing</h3>
+                    <p>Selenium WebDriver, Java, TestNG and Maven basics.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-icon">◇</span>
+                    <h3>API Testing</h3>
+                    <p>Postman, CRUD requests, status codes and JSON responses.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-icon">⌘</span>
+                    <h3>Database Testing</h3>
+                    <p>SQL queries and checking application data.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-icon">☁</span>
+                    <h3>Mobile Testing</h3>
+                    <p>Appium basics and Android application testing.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-icon">✧</span>
+		    <h3>Cybersecurity Fundamentals</h3>
+		    <p>Web security basics, vulnerability identification, and basic security testing.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section projects" id="projects">
+            <p class="small-title">MY LEARNING JOURNEY</p>
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="projects-grid">
+                <article class="card project-card">
+                    <p class="project-label">PROJECT 00</p>
+	<h3>AutomationTestStoreE2E - Web Automation Testing</h3>
+    	<p>
+        Automated end-to-end test scenarios for user
+        registration, login, product selection, shopping
+        cart, and checkout using Selenium WebDriver and Java.
+    	</p>
+    	<a href="https://github.com/TasneemTanashat/automation-test-store-e2e-framework"
+       target="_blank" rel="noopener noreferrer">
+        View on GitHub
+    	</a>
+                </article>
+
+                <article class="card project-card">
+                <p class="project-label">PROJECT 01</p>
+		<h3>Vulno42 - Manual Testing</h3>
+    	<p>
+        Performed functional, UI, and content testing across
+        three interactive web security labs. Designed test
+        cases, identified and reported bugs, and documented
+        test results with severity and priority.
+    	</p>
+    	<a href="https://github.com/TasneemTanashat/Vulno42-Manual-Testing"
+       target="_blank" rel="noopener noreferrer">
+        View on GitHub
+	    </a>
+                </article>
+
+                <article class="card project-card">
+                    <p class="project-label">PROJECT 02</p>
+		<h3>BookStore - API Testing</h3>
+    		<p>
+        Designed and executed API test cases to validate CRUD operations,
+        response status codes and API behavior using Postman and JavaScript assertions.
+    		</p>
+   	 <a href="https://github.com/TasneemTanashat/BookStore-API-Testing"
+       target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </article>
+
+		      <article class="card project-card">
+         <p class="project-label">PROJECT 03</p>
+        <h3>General Store - Mobile App Testing</h3>
+        <p>
+        Automated Android app test scenarios to validate
+        application functionality using Appium and Java.
+        </p>
+        <a href="https://github.com/TasneemTanashat/GeneralStore-Appium-Automation"
+       target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                </article>
+
+
+                <article class="card project-card">
+	<p class="project-label">PROJECT 04</p>
+    	<h3>CodenBox - Web Automation Testing</h3>
+    	<p>
+        Automated test scenarios to validate web elements,
+        user interactions and website functionality using Selenium WebDriver.
+    	</p>
+    	<a href="https://github.com/TasneemTanashat/codenbox-website-testing"
+       target="_blank" rel="noopener noreferrer">View on GitHub</a>
+	</article>
+
+	<article class="card project-card">
+    	<p class="project-label">PROJECT 05</p>
+    	<h3>Database Testing - Automation</h3>
+    	<p>
+        Automated database test scenarios to validate data
+        accuracy, integrity and consistency using SQL queries.
+    	</p>
+    	<a href="https://github.com/TasneemTanashat/database-testing-automation"
+       target="_blank" rel="noopener noreferrer">View on GitHub</a>
+
+                </article>
+            </div>
+        </section>
+
+        <!-- Hobbies -->
+        <section class="section" id="hobbies">
+            <p class="small-title">THINGS I LOVE</p>
+            <h2 class="section-title">My Hobbies</h2>
+
+            <div class="hobbies-list">
+	  <span>♡ Exploring new technologies</span>
+          <span>✿ Software Testing</span>
+          <span>♡ Continuous Learning</span>
+          <span>✿ UI/UX Design</span>
+          <span>♡ Problem Solving</span>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <p class="small-title">LET'S CONNECT</p>
+            <h2 class="section-title">Contact Me</h2>
+
+            <p class="description">
+                Have a question or want to connect? Send me a message!
+            </p>
+
+            <form id="contact-form">
+                <label for="name">Your Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="email">Your Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <label for="message">Your Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message..."
+                    required></textarea>
+
+                <button type="submit" class="button">
+                    Prepare Email
+                </button>
+
+                <p id="form-status" aria-live="polite"></p>
+            </form>
+
+            <p class="github&/LinkedIn-links">
+                Find me on
+                <a href="https://github.com/TasneemTanashat"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
+                 |           
+                <a href="https://www.linkedin.com/in/tasneem-tanashat/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © <span id="year"></span> Eng. Tasneem Tanashat.
+            Crafted with care 🌸
+        </p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+</body>
+</html>
