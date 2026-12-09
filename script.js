@@ -66,5 +66,5 @@ contactForm.addEventListener("submit", function (event) {
     formStatus.textContent = "Opening your email application...";
 
     window.location.href =
-        "mailto:?subject=" + subject + "&body=" + body;
+        "mailto:tasneemtanashat2002@gmail.com?subject=" + subject + "&body=" + body;
 });
