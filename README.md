@@ -8,6 +8,13 @@ The website introduces me as a Computer Engineer and Junior QA Engineer, showcas
 
 Built from scratch using HTML5, CSS3, and JavaScript without using frameworks or templates.
 
+## 🔗 Portfolio Website
+
+You can also explore my portfolio website to learn more about my background, technical skills, and software testing projects.
+
+**Live Website:** [Eng. Tasneem Tanashat – Personal Portfolio](https://tasneemtanashat.github.io/eng.tasneemtanashat-portfolio/)
+
+
 ## ✨ Features
 
 - **Home:** Personal introduction and welcome section.
